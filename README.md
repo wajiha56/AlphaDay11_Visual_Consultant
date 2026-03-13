@@ -108,4 +108,4 @@ Day11_Visual_Consultant/
 
 ---
 
-**Tip:** Attach this chart to Upwork proposals to demonstrate professional Data Science capabilities.
+.
